@@ -1,0 +1,13 @@
+/*Изображение меняет свою видимость в зависимости от размера экрана. Как это исправить?*/
+.box {
+    width: 100%;
+    height: 500px;
+    background-image: url(leo.PNG);
+    background-size: cover; /*на вею доступную площадь*/
+    background-position: center; /*по центру относительно сайта*/
+    background-attachment: fixed; /*Пропадает снизу вверх/ а scroll сверху вниз*/
+}
+
+.scrool {
+    height: 2000px;
+}
